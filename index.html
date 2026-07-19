@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/TOP LOGO.png" />
+    <title>SHREERAJ CHEATS</title>
+    <meta name="description" content="PREMIUM SHREERAJ SYSTEMS CONTROL PANEL" />
+    <meta name="author" content="SHREERAJ" />
+
+    <!-- Block indexing and caching by bots/scrapers -->
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+    <meta name="googlebot" content="noindex, nofollow" />
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+
+    <!-- Prevent referrer leaking -->
+    <meta name="referrer" content="no-referrer" />
+
+    <!-- OG tags -->
+    <meta property="og:title" content="SHREERAJ CHEATS" />
+    <meta property="og:description" content="PREMIUM SHREERAJ SYSTEMS CONTROL PANEL" />
+    <meta property="og:type" content="website" />
+
+    <style>
+      /* Disable text selection globally at CSS level */
+      * {
+        -webkit-user-select: none !important;
+        -moz-user-select: none !important;
+        -ms-user-select: none !important;
+        user-select: none !important;
+        -webkit-touch-callout: none !important;
+      }
+      /* Disable image drag */
+      img { -webkit-user-drag: none; user-drag: none; pointer-events: none; }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <script>
+      // ── Inline early protection (runs before React loads) ──────────────────
+
+      // 1. Block view-source
+      if (window.location.protocol === 'view-source:') {
+        window.location.replace('about:blank');
+      }
+
+      // 2. Block iframe embedding
+      if (window.self !== window.top) {
+        try { window.top.location.href = window.self.location.href; } catch(e) {}
+        document.documentElement.style.display = 'none';
+      }
+
+      // 3. Block known scraper user-agents immediately
+      (function() {
+        var ua = navigator.userAgent.toLowerCase();
+        var blocked = ['httrack','wget','curl','python-requests','scrapy','webzip',
+          'teleport','webcopier','offline explorer','sitesnagger','blackwidow',
+          'webstripper','getright','getleft','grabber','mass downloader',
+          'cyotek','winhttrack','nutch','ia_archiver'];
+        for (var i = 0; i < blocked.length; i++) {
+          if (ua.indexOf(blocked[i]) !== -1) {
+            document.documentElement.innerHTML =
+              '<body style="background:#000;color:#f00;font-family:monospace;display:flex;align-items:center;justify-content:center;height:100vh;font-size:20px;">ACCESS DENIED</body>';
+            return;
+          }
+        }
+      })();
+
+      // 4. Disable right-click before React loads
+      document.addEventListener('contextmenu', function(e) { e.preventDefault(); });
+
+      // 5. Disable F12 / Ctrl+U / Ctrl+S before React loads
+      document.addEventListener('keydown', function(e) {
+        var k = e.key ? e.key.toLowerCase() : '';
+        if (k === 'f12') { e.preventDefault(); return false; }
+        if ((e.ctrlKey || e.metaKey) && (k === 'u' || k === 's' || k === 'p')) {
+          e.preventDefault(); return false;
+        }
+        if ((e.ctrlKey || e.metaKey) && e.shiftKey && (k === 'i' || k === 'j' || k === 'c')) {
+          e.preventDefault(); return false;
+        }
+      });
+    </script>
+  </body>
+</html>
